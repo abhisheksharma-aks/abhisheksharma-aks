@@ -10,8 +10,8 @@
 ```
 
 ### `> whoami`
-**Abhishek Sharma** — IT Support Engineer turned Cybersecurity Enthusiast  
-📍 Kannur, Kerala, India
+**Abhishek Sharma** — IT Support & Systems Troubleshooting | Low-Level Linux & Security Learner  
+📍 Kannur, Kerala, India · Open to Remote & Relocation (Bengaluru / Hyderabad / Delhi NCR)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhisheksharma1225)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:abhisheksharma.aks@outlook.com)
@@ -26,103 +26,78 @@
 ```bash
 $ ./abhishek --info
 
-Name     : Abhishek Sharma
-Role     : IT Support Engineer | Aspiring Ethical Hacker
-Location : Kannur, Kerala, India
-Status   : Learning | Building | Breaking (ethically)
-Focus    : Cybersecurity, Linux, C Programming, Networking
+Name       : Abhishek Sharma
+Target     : IT Support Engineer / Desktop & L1 Service Desk
+Location   : Kannur, Kerala, India (Immediate Joiner)
+Daily OS   : CachyOS Linux (Niri / Alacritty / Fish / Neovim) + Windows / WSL2
+Focus      : Systems Troubleshooting, Networking, Automation & Defensive Security
 ```
 
-I'm an IT Support Engineer with a deep passion for understanding how systems work — and how they break. Currently diving into the world of **ethical hacking and cybersecurity**, studying low-level programming in **C**, exploit development, and the hacker mindset.
+I diagnose OS, hardware, and network issues across **Windows and Linux** and write **Bash and Python** scripts to cut down repetitive L1 support work.
 
-I believe in the **Hacker Ethic** — curiosity, open knowledge, and the art of understanding systems at their deepest level.
+Alongside day-to-day IT support fundamentals, I study **systems internals, C memory layout, GDB debugging, and defensive cybersecurity** to understand how software behaves under the hood and why modern OS security controls work.
 
 ---
 
 ## `> ls -la skills/`
 
-### 🔐 Cybersecurity & Hacking *(Active Learning)*
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+### 🖥️ IT Support, Systems & Networking
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ethical Hacking](https://img.shields.io/badge/Ethical%20Hacking-Learning-red?style=flat-square)
-![Exploit Dev](https://img.shields.io/badge/Exploit%20Dev-Learning-orange?style=flat-square)
-![Networking](https://img.shields.io/badge/Networking-TCP%2FIP%20%7C%20DNS%20%7C%20DHCP-blue?style=flat-square)
-
-### 🖥️ Systems & IT
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-TCP%2FIP%20%7C%20DNS%20%7C%20DHCP%20%7C%20VPN-blue?style=flat-square)
+
+### ⚙️ Automation & Tooling
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-### ☁️ Cloud & Tools
-![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### 🔐 Systems Internals & Security *(Active Study)*
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![GDB](https://img.shields.io/badge/GDB-x86__64%20Debugging-red?style=flat-square)
+![Defensive Security](https://img.shields.io/badge/Security-OS%20Hardening%20%26%20Logs-orange?style=flat-square)
 
 ---
 
 ## `> cat current_mission.txt`
 
-```
-[*] Currently Reading  : Hacking - The Art of Exploitation (Jon Erickson)
-[*] Practicing        : C Programming — Memory, Pointers, Exploits
-[*] Environment       : Termux on Android + Linux
-[*] Next Goal         : Buffer Overflow exploitation
-[*] Certification     : AZ-900 Azure Fundamentals (In Progress)
-[*] Philosophy        : Understand systems deeply. Break ethically. Build better.
+```text
+[*] Lab Workstation   : CachyOS Linux (Niri, Alacritty, Fish, Neovim, GCC/GDB) + WSL2
+[*] Currently Reading : Hacking: The Art of Exploitation (Jon Erickson) — x86-64 Labs
+[*] Hands-On Focus    : C Memory Layout, Stack Frames, PIE/ASLR & OS Mitigations
+[*] Certifications    : Cisco IT Customer Support Basics | CompTIA Security+ (In Progress)
+[*] Principle         : Understand systems deeply. Troubleshoot cleanly. Secure by default.
 ```
 
 ---
 
 ## `> ls projects/`
 
-### 🔐 Cybersecurity & C Programming
+### ⚙️ IT Support & Automation
 | Repository | Description | Status |
-|---|---|---|
-| [c-security-labs](https://github.com/abhisheksharma-aks/c-security-labs) | C programs from *Hacking: The Art of Exploitation* — memory, pointers, shellcode | 🔨 Active |
+| :--- | :--- | :--- |
+| [it-support-scripts](https://github.com/abhisheksharma-aks/it-support-scripts) | User provisioning, password enforcement, group assignment, and logging | ✅ Active |
+| [bash-automation-scripts](https://github.com/abhisheksharma-aks/bash-automation-scripts) | Routine system maintenance and diagnostics for Linux & WSL | ✅ Active |
+| [python-log-parser](https://github.com/abhisheksharma-aks/python-log-parser) | Extracts and summarizes log file errors for faster incident triage | ✅ Active |
 
-### ⚙️ Automation & Scripting
+### 🔐 Systems Internals & C Labs
 | Repository | Description | Status |
-|---|---|---|
-| [bash-automation-scripts](https://github.com/abhisheksharma-aks/bash-automation-scripts) | System maintenance automation for Linux & WSL | ✅ Active |
-| [python-log-parser](https://github.com/abhisheksharma-aks/python-log-parser) | Extracts and summarizes log file errors for troubleshooting | ✅ Active |
-| [it-support-scripts](https://github.com/abhisheksharma-aks/it-supports-scripts) | User creation, password enforcement, group assignment, logging | ✅ Active |
-
----
-
-## `> cat hacker_ethic.txt`
-
-> *"The Hacker Ethic: Information should be free. Access to computers should be unlimited. Decentralization over bureaucracy. Judge by the hacking, not the credentials."*
-> — Steven Levy, Hackers: Heroes of the Computer Revolution
-
-I'm not here to break things maliciously. I'm here to **understand** them deeply.
-
----
-
-## `> ./stats --github`
-
-<div align="center">
-
-![Abhishek's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhisheksharma-aks&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&icon_color=00ff41)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhisheksharma-aks&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9)
-
-</div>
+| :--- | :--- | :--- |
+| [art-of-exploitation-labs](https://github.com/abhisheksharma-aks/art-of-exploitation-labs) | x86-64 C programs, GDB inspections, and technical lab notes from *Hacking: The Art of Exploitation* | 🔨 Active |
 
 ---
 
 ## `> ping abhishek`
 
-```
+```text
 📧  abhisheksharma.aks@outlook.com
-🔗  linkedin.com/in/abhisheksharma1225
-📍  Kannur, Kerala — Open to Remote IT & Security Roles
+🔗  [linkedin.com/in/abhisheksharma1225](https://linkedin.com/in/abhisheksharma1225)
+📍  Kannur, Kerala — Open to Remote & Relocation (Immediate Joiner)
 ```
 
 <div align="center">
-
----
 
 *"In the beginner's mind there are many possibilities, in the expert's mind there are few."*
 
